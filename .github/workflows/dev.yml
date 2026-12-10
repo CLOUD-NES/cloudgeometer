@@ -3,6 +3,7 @@ name: dev
 on:
   push:
     paths:
+      - '.github/workflows/dev.yml'
       - 'src/**'
       - 'tests/**'
       - 'pyproject.toml'
